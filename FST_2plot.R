@@ -25,7 +25,7 @@ ggplot(fst_data, aes(x = BIN_START, y = MEAN_FST)) +
   facet_wrap(~ CHROM, scales = "free_x") +                                # all chromosomes plotted and not just chr 1
   labs(title = "Fst across the genome: Obse vs Obsm", x = "Position", y = "Mean Fst") +
   theme_minimal()
-ggsave("Fst_Obse_vs_Obsm.png", width = 34, height = 18, units = "cm")    # EDIT
+ggsave("Fst_Obse_vs_Obsm.png", width = 34, height = 18, units = "cm")    
 
 # Obse vs Scad
 FST_FILE <- "obse_scad.windowed.weir.fst"
